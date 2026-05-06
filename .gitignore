@@ -1,0 +1,86 @@
+# ========================================
+# .gitignore - Full-stack Web Development
+# ========================================
+
+# --- OS Files ---
+.DS_Store
+Thumbs.db
+desktop.ini
+*.lnk
+
+# --- Editor & IDE ---
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+*.swp
+*~
+
+# --- Node.js ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+.pnp
+.pnp.js
+
+# --- Build Output ---
+dist/
+build/
+out/
+.cache/
+.parcel-cache/
+
+# --- Environment & Secrets ---
+.env
+.env.local
+.env.development
+.env.production
+.env.test
+*.key
+*.pem
+*.cert
+
+# --- Logs ---
+logs/
+*.log
+
+# --- Temporary Files ---
+tmp/
+temp/
+*.tmp
+*.bak
+*.backup
+*.orig
+
+# --- Python (nếu dùng backend Python) ---
+__pycache__/
+*.py[cod]
+*.pyo
+venv/
+.venv/
+*.egg-info/
+
+# --- Dotnet (nếu dùng .NET backend) ---
+bin/
+obj/
+*.user
+*.suo
+.vs/
+
+# --- Media lớn (không commit) ---
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# --- Archives ---
+*.zip
+*.tar.gz
+*.rar
+*.7z

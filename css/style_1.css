@@ -1,0 +1,249 @@
+@charset "utf-8";
+/* CSS Document */
+
+@font-face {
+    font-family: Raleway-Regular;
+    src: url("../fonts/Raleway-Regular.ttf");
+}
+
+@font-face {
+    font-family: Raleway-Bold;
+    src: url("../fonts/Raleway-Bold.ttf");
+}
+
+body {
+    font-family: Raleway-Regular, sans-serif;
+    font-size: 16px;
+    line-height: 30px;
+    color: #777777;
+    margin: 0;
+}
+
+/* Fallback layout in case Bootstrap CDN is unavailable */
+* {
+    box-sizing: border-box;
+}
+
+.container,
+.container-fluid {
+    width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.container {
+    max-width: 1140px;
+}
+
+.row {
+    display: flex;
+    flex-wrap: wrap;
+    margin: 0 -15px;
+}
+
+[class*="col-"] {
+    width: 100%;
+    padding: 0 15px;
+}
+
+@media (min-width: 768px) {
+    .col-md-4 {
+        flex: 0 0 33.3333%;
+        max-width: 33.3333%;
+    }
+
+    .col-md-12 {
+        flex: 0 0 100%;
+        max-width: 100%;
+    }
+}
+
+@media (min-width: 992px) {
+    .col-lg-3 {
+        flex: 0 0 25%;
+        max-width: 25%;
+    }
+
+    .col-lg-4 {
+        flex: 0 0 33.3333%;
+        max-width: 33.3333%;
+    }
+
+    .col-lg-6 {
+        flex: 0 0 50%;
+        max-width: 50%;
+    }
+
+    .col-lg-9 {
+        flex: 0 0 75%;
+        max-width: 75%;
+    }
+}
+
+.navbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 22px 0;
+}
+
+.navbar-brand img {
+    width: 190px;
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar-nav {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+.nav-link {
+    display: inline-block;
+    padding: 10px 16px;
+    text-decoration: none;
+    line-height: 1;
+}
+
+.text-uppercase {
+    text-transform: uppercase;
+}
+
+.carousel {
+    position: relative;
+}
+
+.carousel-inner {
+    overflow: hidden;
+}
+
+.carousel-item {
+    display: none;
+}
+
+.carousel-item.active {
+    display: block;
+}
+
+.carousel-indicators {
+    list-style: none;
+    margin: 0;
+    padding: 0;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+
+.navbar-light .navbar-nav .nav-link {
+    color: #272727;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.navbar-light .navbar-nav .nav-link:hover,
+.navbar-light .navbar-nav .active > .nav-link {
+    color: white;
+    background-color: #ff3c41;
+    font-family: Raleway-Bold;
+}
+
+.navbar-light .navbar-nav .active > .nav-link {
+    padding: 12px 18px;
+}
+
+.carousel .carousel-inner img {
+    width: 100%;
+}
+
+.title p {
+    font-size: 40px;
+    text-align: center;
+    font-family: Raleway-Bold;
+    color: #1b1b1b;
+    letter-spacing: 2px;
+    padding: 60px 0 30px 0;
+}
+
+.about-img {
+    width: 100%;
+}
+
+.about-content h3 {
+    font-size: 26px;
+    font-family: Raleway-Bold;
+    color: #3c3c3c;
+}
+
+.about-content button {
+    background: white;
+    border: 2.5px solid #0d5a7a;
+    border-radius: 8px;
+    font-size: 13px;
+    font-family: Raleway-Bold;
+    color: #0d5a7a;
+    padding: 8px 28px;
+    cursor: pointer;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.about-content button:hover {
+    background-color: #0d5a7a;
+    color: white;
+}
+
+.line {
+    height: 1px;
+    background: #f7f7f7;
+    margin: 20px auto;
+}
+
+.about-icon {
+    font-size: 40px;
+    color: #76daff;
+}
+
+.about-service h4 {
+    font-size: 20px;
+    color: #222222;
+    font-family: Raleway-Bold;
+    font-weight: 100;
+    letter-spacing: 1px;
+}
+
+.about-service p {
+    font-size: 16px;
+    color: #777777;
+    font-family: Raleway-Regular;
+}
+
+@media screen and (max-width: 992px) {
+    .about-img,
+    .about-content {
+        text-align: center;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    .navbar-light .navbar-brand {
+        width: 60%;
+    }
+
+    .navbar-brand img {
+        width: 170px;
+    }
+
+    .navbar {
+        padding: 14px 0;
+    }
+
+    .about-img {
+        display: none;
+    }
+}
